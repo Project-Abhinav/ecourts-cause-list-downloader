@@ -1,0 +1,51 @@
+# 🐍 Python virtual environment
+
+.venv/
+venv/
+env/
+ENV/
+
+# 📦 Python cache & build files
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# 🧠 Streamlit cache
+
+.streamlit/
+.streamlit/secrets.toml
+.streamlit/config.toml
+.streamlit/logs/
+
+# 📄 Environment files
+
+.env
+*.env
+
+# 🗂️ IDE & editor files
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 💾 OS-generated files
+
+.DS_Store
+Thumbs.db
+
+# 🚀 Jupyter notebooks checkpoints
+
+.ipynb_checkpoints/
+
+# 📁 Temporary files
+
+*.log
+*.tmp
+*.bak
